@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__be460348-1d5a-40e5-848a-c9d261b679e2__notion-search",
+      "mcp__be460348-1d5a-40e5-848a-c9d261b679e2__notion-fetch",
+      "mcp__be460348-1d5a-40e5-848a-c9d261b679e2__notion-create-database",
+      "mcp__be460348-1d5a-40e5-848a-c9d261b679e2__notion-create-view",
+      "mcp__be460348-1d5a-40e5-848a-c9d261b679e2__notion-create-pages",
+      "mcp__be460348-1d5a-40e5-848a-c9d261b679e2__notion-update-page",
+      "Bash(bun init *)",
+      "Bash(bun add *)",
+      "Bash(bun run *)",
+      "Bash(mysql -u root -e \"CREATE DATABASE IF NOT EXISTS ai_pm_tasks;\")"
+    ]
+  }
+}
